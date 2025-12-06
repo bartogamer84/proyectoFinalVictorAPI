@@ -26,12 +26,12 @@ function Traveler({ onCreateCard }) {
 
       <img
         className="traveler-profile__image"
-        src="/assets/images/632510e53b3ae17f36993d7993c9fe8f.jpg"
+        src="/assets/images/profile.jpg"
         alt="Avatar"
       />
 
       <div className="traveler-profile__details">
-        <h1 className="traveler-profile__name">Alejandro Villa</h1>
+        <h1 className="traveler-profile__name">Hombre aña</h1>
 
         <button
           aria-label="Edit traveler profile"
