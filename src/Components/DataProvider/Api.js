@@ -39,7 +39,7 @@ class Api {
   }
 }
 
-const api = new Api("https://dispinteligentes9b.onrender.com", {
+const api = new Api("https://exercise-2-9b1o.onrender.com", {
   "Content-Type": "application/json",
 });
 

@@ -12,6 +12,7 @@ function App() {
     try {
       const data = await api.getallcards();
       setCards(data);
+      console.log(data);
     } catch (error) {
       console.error(error);
     }
